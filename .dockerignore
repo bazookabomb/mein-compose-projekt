@@ -1,0 +1,5 @@
+node_modules
+# Ignore Dockerfile and docker-compose files
+.git
+env
+dist
